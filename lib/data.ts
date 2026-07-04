@@ -147,3 +147,4 @@ export const partyColors: Record<string, string> = {
 
 export const regions = ['All', 'Northeast', 'Southeast', 'Midwest', 'Southwest', 'West']
 export const sentiments = ['All', 'cautiously optimistic', 'concerned', 'excited', 'uncertain']
+// good enough
